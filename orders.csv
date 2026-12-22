@@ -1,0 +1,7 @@
+order_id,customer,email,status,ttn
+O01,Навчальна клієнтка 1,one@example.invalid,,
+O02,Навчальна клієнтка 2,,,
+O03,Навчальна клієнтка 3,three@example.invalid,Пошито,
+O04,Навчальна клієнтка 4,four@example.invalid,Пошито,10000004
+O05,Навчальна клієнтка 5,five@example.invalid,,
+O06,Навчальна клієнтка 6,six@example.invalid,,
